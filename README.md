@@ -1,6 +1,6 @@
 # 🛡️ KidTV Guard — Kênh tải chính thức & Cập nhật
 
-**KidTV Guard** là ứng dụng miễn phí giúp bố mẹ kiểm soát thời lượng xem TV của trẻ nhỏ một cách tự động, nhẹ nhàng và ẩn danh 100% (không thu thập Email hay số điện thoại).
+**KidTV Guard** là ứng dụng miễn phí giúp bố mẹ kiểm soát thời lượng xem TV của trẻ nhỏ một cách tự động, nhẹ nhàng và không cần đăng ký email hay số điện thoại.
 
 ---
 
