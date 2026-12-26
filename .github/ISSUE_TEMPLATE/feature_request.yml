@@ -1,0 +1,37 @@
+name: "💡 Góp ý tính năng (Feature Request)"
+description: "Đề xuất tính năng mới hoặc cải tiến giao diện / trải nghiệm cho KidTV Guard"
+title: "[Góp ý] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã góp ý giúp KidTV Guard hữu ích hơn cho các gia đình!
+
+  - type: textarea
+    id: need
+    attributes:
+      label: "Nhu cầu thực tế của bạn"
+      description: "Vấn đề hoặc tình huống nào trong thực tế khiến bạn cần tính năng này?"
+      placeholder: "Ví dụ: Nhà mình có đầu TVBox cắm HDMI2..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Cách dùng mong muốn"
+      description: "Bạn hình dung tính năng này sẽ xuất hiện và hoạt động ra sao?"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Mức độ cần thiết"
+      options:
+        - "Rất cần thiết (ảnh hưởng trực tiếp việc sử dụng hàng ngày)"
+        - "Hữu ích (có thì tiện hơn nhiều)"
+        - "Ý tưởng cải thiện thêm (không gấp)"
+    validations:
+      required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📖 Xem hướng dẫn cài đặt & sử dụng"
+    url: https://kidtvvn.duckdns.org/huong-dan
+    about: "Hướng dẫn từng bước cài đặt KidTV Guard cho TV LG (Android / Windows) và KidTiVi."
+  - name: "📥 Tải bản cài mới nhất"
+    url: https://github.com/vietdungtd91/kidtv-guard-releases/releases/latest
+    about: "Trang tải trực tiếp APK Android và EXE Windows kèm mã SHA-256."

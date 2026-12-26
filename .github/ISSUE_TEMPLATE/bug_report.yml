@@ -1,0 +1,67 @@
+name: "🐛 Báo lỗi (Bug Report)"
+description: "Báo cáo sự cố khi cài đặt, ghép nối TV LG hoặc sử dụng KidTV Guard / KidTiVi"
+title: "[Lỗi] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã báo lỗi! Vui lòng điền các thông tin bên dưới để mình kiểm tra và khắc phục nhanh nhất.
+
+  - type: input
+    id: tv_model
+    attributes:
+      label: "Hãng / Model TV (và phiên bản webOS nếu biết)"
+      description: "Ví dụ: LG 43UK6540PTD (webOS 4.0) hoặc LG 55C2 (webOS 22)"
+      placeholder: "LG ..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Nền tảng đang sử dụng"
+      options:
+        - "Điện thoại Android (trạm LG)"
+        - "Máy tính Windows (trạm LG)"
+        - "Web điều khiển từ xa 4G (iPhone / Android / PC)"
+        - "KidTiVi trên trình duyệt TV LG"
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: "Phiên bản app đang cài"
+      description: "Xem ngay dưới tên app (VD: Android v1.0.22 hoặc Windows v1.0.3)"
+      placeholder: "v1.0.22"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Các bước gây lỗi"
+      description: "Mô tả từng bước bạn đã thao tác dẫn đến lỗi"
+      placeholder: |
+        1. Mở app và vào mục...
+        2. Bấm nút...
+        3. Lỗi xảy ra là...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Kết quả mong đợi"
+      description: "Bạn mong app hoạt động như thế nào trong tình huống đó?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Ảnh chụp màn hình / Nhật ký (nếu có)"
+      description: "Bạn có thể dán trực tiếp ảnh chụp màn hình hoặc kết quả từ nút 🩺 Kiểm tra nhanh vào ô này (nhớ che thông tin riêng tư nếu có)."
+    validations:
+      required: false
