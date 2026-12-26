@@ -4,7 +4,26 @@ Tất cả thay đổi chính thức của các bản cài **KidTV Guard** cho *
 
 ---
 
-## Phiên bản hiện hành — Android `v1.0.22` · Windows `v1.0.3` (2026-12-26)
+## Phiên bản hiện hành — Android `v1.0.23` · Windows `v1.0.4` (2026-12-26)
+
+### 📱 Điện thoại Android (trạm LG) — `v1.0.23` (`versionCode: 25`)
+- **Phiên xem thời gian thực:** Ghi nhận thời điểm bắt đầu phiên xem hiện tại và thời lượng đang xem liên tục của ứng dụng / cổng HDMI đang mở.
+- **Âm lượng & tắt tiếng TV từ xa:** Theo dõi mức âm lượng hiện tại, trạng thái tắt tiếng (mute) và hỗ trợ bố mẹ tăng/giảm âm lượng, tắt/bật tiếng TV LG từ xa qua Web 4G (giữ nguyên ghép nối TV cũ).
+- **Sức khỏe máy trạm & pin:** Gửi kèm phần trăm pin và trạng thái đang cắm sạc ngay trong gói heartbeat hiện có (không tạo kết nối riêng, không cần thêm quyền nhạy cảm).
+- **Chi tiết kỹ thuật TV:** Đọc phiên bản webOS, model TV, địa chỉ IP nội bộ và phiên bản app trạm để hiển thị gọn trong mục chi tiết kỹ thuật trên Web 4G.
+
+### 💻 Máy tính Windows (trạm LG) — `v1.0.4` (`versionCode: 5`)
+- **Phiên xem, âm lượng & điều khiển âm lượng TV từ xa:** Theo dõi phiên xem hiện tại, mức âm lượng / tắt tiếng và hỗ trợ tăng/giảm/tắt tiếng TV LG từ xa qua Web 4G (bỏ qua mục pin vì chạy trên PC/Mini PC).
+- **Chi tiết kỹ thuật TV:** Gửi phiên bản webOS, model TV và phiên bản app trạm kèm heartbeat.
+
+### 🌐 Bảng điều khiển Web 4G & Chính sách bảo mật
+- **Bố cục gọn 1 khung màn hình trên điện thoại:** Hiển thị ngay 5 thông tin chính (đang xem gì, phiên này bao lâu, đã xem/còn lại, âm lượng + nút `− / 🔇 / +`, sức khỏe máy trạm & pin) mà không cần cuộn; thông tin nào TV không hỗ trợ sẽ tự ẩn.
+- **Cảnh báo mất liên lạc quá 5 phút:** Hiện khung cảnh báo đỏ trên Web 4G và gửi thông báo đẩy (Web Push) nếu đã bật.
+- **Chính sách bảo mật (`privacy.html`):** Cập nhật minh bạch các dữ liệu kỹ thuật mới (vẫn không thu thập email, SĐT hay dữ liệu cá nhân).
+
+---
+
+## Android `v1.0.22` · Windows `v1.0.3` (2026-12-26)
 
 ### 📱 Điện thoại Android (trạm LG) — `v1.0.22` (`versionCode: 24`)
 - **Cải thiện bàn phím mã PIN bố mẹ:** Tự động focus vào ô nhập và tự bật bàn phím số khi màn hình hỏi PIN xuất hiện; nhập đủ 4 chữ số tự động mở khóa và tự ẩn bàn phím ngay.
