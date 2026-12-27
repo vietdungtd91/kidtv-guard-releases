@@ -4,7 +4,23 @@ Tất cả thay đổi chính thức của các bản cài **KidTV Guard** cho *
 
 ---
 
-## Phiên bản hiện hành — Android `v1.0.23` · Windows `v1.0.4` (2026-12-26)
+## Phiên bản hiện hành — Android `v1.0.24` · Windows `v1.0.5` (2026-12-27)
+
+### 📱 Điện thoại Android (trạm LG) — `v1.0.24` (`versionCode: 26`)
+- **Chống treo kết nối Cloud (socket "ma"):** Thêm bộ giám sát 65 giây — nếu sau khi điện thoại ngủ tiết kiệm pin (Doze) hoặc Wi-Fi chập chờn mà không nhận phản hồi từ Cloud, app tự ép cắt kết nối treo và nối lại ngay lập tức.
+- **Tự nối lại tức thì khi có Wi-Fi:** Lắng nghe sự kiện phục hồi mạng (`ConnectivityManager.NetworkCallback`) để nối lại Cloud và TV LG ngay sau 1,5 giây mà không cần mở lại app.
+- **Ghi rõ nguyên nhân lỗi Cloud:** Nhật ký hiển thị mã lỗi cụ thể (mạng / DNS / HTTP 401) để dễ chẩn đoán hơn.
+
+### 💻 Máy tính Windows (trạm LG) — `v1.0.5` (`versionCode: 6`)
+- **Chống treo kết nối Cloud & tự nối lại khi phục hồi mạng:** Thêm bộ giám sát 65 giây chống socket treo và lắng nghe `NetworkAvailabilityChanged` để tự nối lại ngay khi máy tính tỉnh dậy từ chế độ ngủ hoặc mạng LAN/Wi-Fi có lại.
+
+### 🌐 Máy chủ Cloud & Web 4G (iPhone / Android)
+- **Tự làm mới ngay khi quay lại Safari/PWA:** Bắt sự kiện `visibilitychange`, `pageshow`, `focus`, `online` để cập nhật trạng thái mới nhất tức thì, kèm nút **🔄 Kiểm tra lại** ngay trên khung cảnh báo.
+- **Tự dọn socket zombie trên máy chủ:** Tự động đóng các kết nối không phản hồi ping/pong quá 65 giây để phản ánh trạng thái online/offline chuẩn xác.
+
+---
+
+## Android `v1.0.23` · Windows `v1.0.4` (2026-12-26)
 
 ### 📱 Điện thoại Android (trạm LG) — `v1.0.23` (`versionCode: 25`)
 - **Phiên xem thời gian thực:** Ghi nhận thời điểm bắt đầu phiên xem hiện tại và thời lượng đang xem liên tục của ứng dụng / cổng HDMI đang mở.
