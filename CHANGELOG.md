@@ -4,7 +4,21 @@ Tất cả thay đổi chính thức của các bản cài **KidTV Guard** cho *
 
 ---
 
-## Phiên bản hiện hành — Android `v1.0.24` · Windows `v1.0.5` (2026-12-27)
+## Phiên bản hiện hành — Windows `v1.0.6` · Android `v1.0.24` (2026-12-28)
+
+### 💻 Máy tính Windows (trạm LG) — `v1.0.6` (`versionCode: 7`)
+- **Khóa PIN bố mẹ ngay khi mở trực tiếp `.exe`:** Khi đã bật mã PIN 4 số, mọi lần bấm đúp mở lại file `.exe` (từ Downloads / Desktop hay bất kỳ thư mục nào) đều bắt buộc nhập đúng mã PIN mới hiện giao diện chỉnh sửa; nếu bấm Hủy hoặc nhập sai, app vẫn chạy ẩn dưới khay đồng hồ tiếp tục canh TV (trừ lúc tự khởi động ẩn cùng Windows `--minimized`).
+- **Khóa PIN menu chuột phải ở khay đồng hồ:** Bắt buộc nhập đúng mã PIN trước khi **Thoát hẳn KidTV Guard**, **Khóa / Mở khóa TV LG** hoặc **Tắt TV LG** từ biểu tượng góc đồng hồ — chống trẻ bấm chuột phải tắt app để lách khóa.
+- **Tự bật hộp thoại PIN khi bấm đúp `.exe` lúc app đang chạy ngầm:** Tự đánh thức phiên đang chạy để hỏi mã PIN ngay thay vì chỉ hiện thông báo.
+- **Cải thiện hộp thoại mã PIN:** Hỏi lại PIN cũ khi muốn tắt/đổi PIN, yêu cầu nhập 2 lần xác nhận khi đặt PIN mới, tự focus ô nhập, chỉ nhận chữ số và tự mở khóa ngay khi nhập đủ 4 số.
+
+### 🌐 Web 4G & TV LG (cập nhật trực tiếp trên máy chủ)
+- **Tối ưu RAM cho KidTiVi & Màn hình cảnh báo đỏ trên TV LG đời cũ:** Hủy hẳn trình phát YouTube khi đóng video / khóa đỏ, nén ảnh đại diện, tải từng đợt 12 video nhẹ giúp tránh lỗi tràn bộ nhớ trình duyệt webOS.
+- **Nâng cấp Web 4G:** Giữ đăng nhập 365 ngày tự gia hạn, thêm nút **🔓 Mở khóa** riêng, thẻ tóm tắt & so sánh xu hướng 7 ngày, lịch sử video KidTiVi & nhật ký thao tác gần đây trong tab Báo cáo, form góp ý/báo lỗi trực tiếp.
+
+---
+
+## Android `v1.0.24` · Windows `v1.0.5` (2026-12-27)
 
 ### 📱 Điện thoại Android (trạm LG) — `v1.0.24` (`versionCode: 26`)
 - **Chống treo kết nối Cloud (socket "ma"):** Thêm bộ giám sát 65 giây — nếu sau khi điện thoại ngủ tiết kiệm pin (Doze) hoặc Wi-Fi chập chờn mà không nhận phản hồi từ Cloud, app tự ép cắt kết nối treo và nối lại ngay lập tức.
