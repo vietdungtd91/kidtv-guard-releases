@@ -4,7 +4,17 @@ Tất cả thay đổi chính thức của các bản cài **KidTV Guard** cho *
 
 ---
 
-## Phiên bản hiện hành — Windows `v1.0.6` · Android `v1.0.24` (2026-12-28)
+## Phiên bản hiện hành — Windows `v1.0.7` · Android `v1.0.24` (2026-12-28)
+
+### 💻 Máy tính Windows (trạm LG) — `v1.0.7` (`versionCode: 8`)
+- **Giữ máy thức 24/7 khi chạy ngầm (mặc định bật):** Gọi API nguồn Windows (`SetThreadExecutionState`) để ngăn laptop/PC tự đưa vào chế độ ngủ (*Idle Sleep*) sau 15–30 phút không dùng — màn hình vẫn tắt bình thường để tiết kiệm điện nhưng CPU & Wi-Fi giữ kết nối liên tục.
+- **Nút 1 chạm mở cài đặt "Gập nắp không ngủ":** Bổ sung nút mở thẳng trang *Choose what closing the lid does* trong Control Panel kèm hướng dẫn đổi *When I close the lid → Do nothing* cho gia đình dùng laptop gập màn hình.
+- **Tự nối lại tức thì khi máy tính tỉnh dậy:** Bắt sự kiện `PowerModeChanged (Resume)` để nối lại Cloud và TV LG ngay sau 2 giây.
+- **Giữ đầy đủ tính năng khóa PIN chặt từ `v1.0.6`:** Bắt buộc nhập mã PIN 4 số khi mở trực tiếp `.exe`, khi bấm menu chuột phải ở khay đồng hồ (*Thoát / Khóa / Tắt TV*) và khi đổi/tắt PIN.
+
+---
+
+## Windows `v1.0.6` · Android `v1.0.24` (2026-12-28)
 
 ### 💻 Máy tính Windows (trạm LG) — `v1.0.6` (`versionCode: 7`)
 - **Khóa PIN bố mẹ ngay khi mở trực tiếp `.exe`:** Khi đã bật mã PIN 4 số, mọi lần bấm đúp mở lại file `.exe` (từ Downloads / Desktop hay bất kỳ thư mục nào) đều bắt buộc nhập đúng mã PIN mới hiện giao diện chỉnh sửa; nếu bấm Hủy hoặc nhập sai, app vẫn chạy ẩn dưới khay đồng hồ tiếp tục canh TV (trừ lúc tự khởi động ẩn cùng Windows `--minimized`).
