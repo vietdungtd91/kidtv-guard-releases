@@ -4,7 +4,26 @@ Tất cả thay đổi chính thức của các bản cài **KidTV Guard** cho *
 
 ---
 
-## Phiên bản hiện hành — Android `v1.0.25` · Windows `v1.0.7` (2026-12-29)
+## Phiên bản hiện hành — Android `v1.1.0` · Windows `v1.1.0` (2026-12-29)
+
+### ✨ Nâng cấp giao diện Premium đồng bộ toàn hệ thống (Web 4G · Android · Windows · TV LG)
+- **Nhận diện thương hiệu & hệ thống Icon vector thống nhất:** Thay bộ emoji rời rạc bằng **Logo khiên SVG thương hiệu** và bộ icon vector nét mảnh đồng nhất xuyên suốt từ Web 4G, trang Hướng dẫn, KidTiVi đến app Android và Windows.
+- **Vòng tròn đếm giờ Screen Time:** Trực quan hóa ngay số phút còn lại ở trung tâm màn hình Tổng quan (tự đổi màu xanh ngọc → hổ phách → đỏ theo mức tiêu thụ, hỗ trợ chế độ Bố Mẹ xem).
+- **Web 4G & Màn hình khóa đỏ TV LG (`alert.html`) + KidTiVi TV:** Thanh trên cùng gọn đúng **1 dòng** trên điện thoại, công tắc gạt mượt kiểu iOS/Material, bảng màu Sáng/Tối tinh tế; màn hình khóa đỏ trên TV LG nâng cấp lên nền đỏ rượu vang trầm kèm đồng hồ nghỉ mắt sắc nét mà vẫn siêu nhẹ RAM cho TV đời cũ; KidTiVi TV ấm áp và rõ viền focus điều khiển hơn.
+
+### 📱 Điện thoại Android (trạm LG) — `v1.1.0` (`versionCode: 28`)
+- **Font tiếng Việt `Be Vietnam Pro` nhúng sẵn:** Đồng bộ 100% kiểu chữ tiếng Việt sắc nét như trên Web, hoạt động hoàn toàn offline.
+- **Tự động Sáng / Tối theo hệ thống (Material 3 DayNight):** Kèm nút đổi nhanh *Tự động / Sáng / Tối* ngay góc trên (giữ nguyên trạng thái tab và phiên mở khóa PIN khi đổi giao diện).
+- **Chia 3 tab gọn nhẹ (Bottom Navigation):** *Tổng quan* (kèm vòng tròn Screen Time) · *TV & Luật* · *4G & Hệ thống* — thay cho trang cuộn dọc dài trước đây.
+
+### 💻 Máy tính Windows (trạm LG) — `v1.1.0` (`versionCode: 9`)
+- **Chia 3 tab gọn gàng:** *Tổng quan* (vẽ vòng tròn Screen Time khử răng cưa bằng GDI+) · *TV & Luật* · *4G & Hệ thống*.
+- **Hỗ trợ Sáng / Tối theo Windows:** Tự nhận diện theme Windows 10/11 (kể cả thanh tiêu đề cửa sổ) kèm nút đổi nhanh Sáng/Tối ngay góc trên.
+- Giữ trọn toàn bộ tính năng từ `v1.0.7`: khóa PIN chặt khi mở `.exe` & ở khay đồng hồ, giữ máy thức 24/7 và nút mở cài đặt *Gập nắp không ngủ* (`141.5 KB` chạy ngay không cần cài đặt).
+
+---
+
+## Android `v1.0.25` · Windows `v1.0.7` (2026-12-29)
 
 ### 📱 Điện thoại Android (trạm LG) — `v1.0.25` (`versionCode: 27`)
 - **⚡ Bật "Pin → Không hạn chế" bằng 1 chạm:** Khi bấm nút chạy ngầm (hoặc trong **🩺 Kiểm tra nhanh**), app mở thẳng hộp thoại hệ thống của Android (`REQUEST_IGNORE_BATTERY_OPTIMIZATIONS`) — chỉ cần bấm **Cho phép** 1 lần là xong, không phải tự tìm trong Cài đặt.
