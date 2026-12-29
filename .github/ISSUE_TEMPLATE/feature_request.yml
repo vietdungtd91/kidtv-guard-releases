@@ -1,12 +1,12 @@
 name: "💡 Góp ý tính năng (Feature Request)"
-description: "Đề xuất tính năng mới hoặc cải tiến giao diện / trải nghiệm cho KidTV Guard"
+description: "Đề xuất tính năng mới hoặc cải tiến giao diện / trải nghiệm cho TiviNgoan"
 title: "[Góp ý] "
 labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        Cảm ơn bạn đã góp ý giúp KidTV Guard hữu ích hơn cho các gia đình!
+        Cảm ơn bạn đã góp ý giúp TiviNgoan hữu ích hơn cho các gia đình!
 
   - type: textarea
     id: need

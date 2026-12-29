@@ -1,5 +1,5 @@
 name: "🐛 Báo lỗi (Bug Report)"
-description: "Báo cáo sự cố khi cài đặt, ghép nối TV LG hoặc sử dụng KidTV Guard / KidTiVi"
+description: "Báo cáo sự cố khi cài đặt, ghép nối TV LG hoặc sử dụng TiviNgoan / KidTiVi"
 title: "[Lỗi] "
 labels: ["bug"]
 body:

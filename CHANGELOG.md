@@ -1,10 +1,18 @@
 # 📋 Lịch sử cập nhật (CHANGELOG)
 
-Tất cả thay đổi chính thức của các bản cài **KidTV Guard** cho **TV LG (webOS)** được ghi nhận tại đây.
+Tất cả thay đổi chính thức của các bản cài **TiviNgoan** *(trước đây là KidTV Guard)* cho **TV LG (webOS)** được ghi nhận tại đây.
 
 ---
 
-## Phiên bản hiện hành — Android `v1.1.0` · Windows `v1.1.0` (2026-12-29)
+## Phiên bản hiện hành — Android `v1.1.1` · Windows `v1.1.1` (2026-12-29)
+
+### 🏷️ Chính thức đổi tên thương hiệu sang **TiviNgoan**
+- Đồng bộ tên thương hiệu mới **TiviNgoan** xuyên suốt trên Web 4G, trang Hướng dẫn, Màn hình khóa đỏ TV LG, Chính sách bảo mật, app Android (`v1.1.1`, `versionCode 29`) và app Windows (`v1.1.1`, `versionCode 10`).
+- **Tương thích ngược 100% khi cập nhật:** Giữ nguyên mã gói Android (`com.kidtvguard.app`), kho lưu cấu hình Windows, đường dẫn trang chủ (`kidtvvn.duckdns.org`) và mã gia đình — cài đè lên bản cũ giữ trọn ghép nối TV LG, mã PIN và toàn bộ cài đặt!
+
+---
+
+## Android `v1.1.0` · Windows `v1.1.0` (2026-12-29)
 
 ### ✨ Nâng cấp giao diện Premium đồng bộ toàn hệ thống (Web 4G · Android · Windows · TV LG)
 - **Nhận diện thương hiệu & hệ thống Icon vector thống nhất:** Thay bộ emoji rời rạc bằng **Logo khiên SVG thương hiệu** và bộ icon vector nét mảnh đồng nhất xuyên suốt từ Web 4G, trang Hướng dẫn, KidTiVi đến app Android và Windows.

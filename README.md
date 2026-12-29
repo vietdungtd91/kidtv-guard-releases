@@ -1,6 +1,6 @@
-# 🛡️ KidTV Guard — Kênh tải chính thức & Cập nhật
+# 🛡️ TiviNgoan — Kênh tải chính thức & Cập nhật
 
-**KidTV Guard** là ứng dụng miễn phí giúp bố mẹ kiểm soát thời lượng xem TV của trẻ nhỏ một cách tự động, nhẹ nhàng và không cần đăng ký email hay số điện thoại.
+**TiviNgoan** *(tên cũ: KidTV Guard)* là ứng dụng giúp bố mẹ kiểm soát thời lượng xem TV của trẻ nhỏ một cách tự động, nhẹ nhàng và không cần đăng ký email hay số điện thoại.
 
 ---
 
@@ -24,8 +24,8 @@
 👉 **[Tải bản phát hành mới nhất tại mục Releases →](https://github.com/vietdungtd91/kidtv-guard-releases/releases/latest)**
 
 Gồm 2 bản chính thức cho TV LG:
-1. **Điện thoại Android (trạm canh TV LG):** `KidTV-Guard-v1.1.0.apk`
-2. **Máy tính Windows (trạm canh TV LG):** `KidTV-Guard-Windows-v1.1.0.exe`
+1. **Điện thoại Android (trạm canh TV LG):** `TiviNgoan-v1.1.1.apk`
+2. **Máy tính Windows (trạm canh TV LG):** `TiviNgoan-Windows-v1.1.1.exe`
 
 *(Mỗi bản phát hành đều kèm mã **SHA-256** để bạn đối chiếu tính toàn vẹn của tệp tải về.)*
 
@@ -39,7 +39,7 @@ Gồm 2 bản chính thức cho TV LG:
 
 ## 🔔 Nhận thông báo tự động khi có bản cập nhật mới
 
-Để GitHub tự gửi thông báo mỗi khi KidTV Guard ra phiên bản mới:
+Để GitHub tự gửi thông báo mỗi khi TiviNgoan ra phiên bản mới:
 1. Đăng nhập tài khoản GitHub của bạn.
 2. Nhìn góc trên bên phải trang này, bấm nút **👁️ Watch** (hoặc **Unwatch**).
 3. Chọn **Custom** → tích vào ô **Releases** → bấm **Apply**.
