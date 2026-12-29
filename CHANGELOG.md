@@ -4,7 +4,18 @@ Tất cả thay đổi chính thức của các bản cài **KidTV Guard** cho *
 
 ---
 
-## Phiên bản hiện hành — Windows `v1.0.7` · Android `v1.0.24` (2026-12-28)
+## Phiên bản hiện hành — Android `v1.0.25` · Windows `v1.0.7` (2026-12-29)
+
+### 📱 Điện thoại Android (trạm LG) — `v1.0.25` (`versionCode: 27`)
+- **⚡ Bật "Pin → Không hạn chế" bằng 1 chạm:** Khi bấm nút chạy ngầm (hoặc trong **🩺 Kiểm tra nhanh**), app mở thẳng hộp thoại hệ thống của Android (`REQUEST_IGNORE_BATTERY_OPTIMIZATIONS`) — chỉ cần bấm **Cho phép** 1 lần là xong, không phải tự tìm trong Cài đặt.
+- **🚀 Gợi ý & mở thẳng mục Tự khởi động (AutoStart) theo hãng:** Ngay trong **🩺 Kiểm tra nhanh**, app tự nhận diện máy **Xiaomi / Redmi / Poco, Oppo / Realme / OnePlus, Vivo / iQOO, Huawei / Honor** và hiện nút 1 chạm mở thẳng trang cài đặt Tự khởi động tương ứng của hãng (kèm hướng dẫn chi tiết từng hãng).
+
+### 🌐 Máy chủ Cloud & Thông báo đẩy (Web Push)
+- **🪫 Cảnh báo đẩy khi điện thoại trạm sắp hết pin (≤15%, chưa cắm sạc):** Tự gửi thông báo đẩy về iPhone/Android của bố mẹ để kịp cắm sạc trước khi máy trạm tắt nguồn (chỉ báo 1 lần mỗi chu kỳ xả pin, không gây spam; tự bỏ qua máy tính Windows).
+
+---
+
+## Windows `v1.0.7` · Android `v1.0.24` (2026-12-28)
 
 ### 💻 Máy tính Windows (trạm LG) — `v1.0.7` (`versionCode: 8`)
 - **Giữ máy thức 24/7 khi chạy ngầm (mặc định bật):** Gọi API nguồn Windows (`SetThreadExecutionState`) để ngăn laptop/PC tự đưa vào chế độ ngủ (*Idle Sleep*) sau 15–30 phút không dùng — màn hình vẫn tắt bình thường để tiết kiệm điện nhưng CPU & Wi-Fi giữ kết nối liên tục.

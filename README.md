@@ -24,7 +24,7 @@
 👉 **[Tải bản phát hành mới nhất tại mục Releases →](https://github.com/vietdungtd91/kidtv-guard-releases/releases/latest)**
 
 Gồm 2 bản chính thức cho TV LG:
-1. **Điện thoại Android (trạm canh TV LG):** `KidTV-Guard-v1.0.24.apk`
+1. **Điện thoại Android (trạm canh TV LG):** `KidTV-Guard-v1.0.25.apk`
 2. **Máy tính Windows (trạm canh TV LG):** `KidTV-Guard-Windows-v1.0.7.exe`
 
 *(Mỗi bản phát hành đều kèm mã **SHA-256** để bạn đối chiếu tính toàn vẹn của tệp tải về.)*
