@@ -4,7 +4,16 @@ Tất cả thay đổi chính thức của các bản cài **TiviNgoan** *(trư�
 
 ---
 
-## Phiên bản hiện hành — Android `v1.1.1` · Windows `v1.1.1` (2026-12-29)
+## Phiên bản hiện hành — Android `v1.1.2` · Windows `v1.1.2` (2026-12-29)
+
+### 🔴 Sửa triệt để lỗi TV LG hiện màn hình trắng thay vì màu đỏ khi khóa
+- **Chọn chuẩn IP Wi-Fi cùng lớp mạng `/24` với TV LG (Android `v1.1.2` & Windows `v1.1.2`):** Loại bỏ hoàn toàn card mạng SIM/VoLTE (`rmnet`, `ccmni`, `ims`) trên điện thoại 2 SIM và card mạng ảo/VPN (`tun`, `WSL`, `Hyper-V`, `Docker`, `Tailscale`, `WARP`...) — chấm dứt lỗi app gửi nhầm IP `10.x.x.x` sang TV khiến trình duyệt TV không tải được trang đỏ và hiện màn trắng.
+- **Tự động dự phòng sang trang cảnh báo đỏ Cloud:** Nếu router nhà bạn bật chế độ *Cách ly Wi-Fi (AP Isolation)* hoặc tường lửa Windows chặn cổng nội bộ `18456`, sau 1 nhịp kiểm tra app tự chuyển sang mở màn hình đỏ trực tiếp từ máy chủ Cloud (vẫn hiển thị đúng lời nhắn bố mẹ gửi).
+- **Đồng bộ thiết kế màn đỏ rượu vang `TiviNgoan` & tương thích webOS đời cũ:** Bổ sung màu nền đỏ cứng + cỡ chữ dự phòng cho trình duyệt LG webOS 3.0–4.0 đời cũ để luôn hiển thị rõ ràng, sắc nét.
+
+---
+
+## Android `v1.1.1` · Windows `v1.1.1` (2026-12-29)
 
 ### 🏷️ Chính thức đổi tên thương hiệu sang **TiviNgoan**
 - Đồng bộ tên thương hiệu mới **TiviNgoan** xuyên suốt trên Web 4G, trang Hướng dẫn, Màn hình khóa đỏ TV LG, Chính sách bảo mật, app Android (`v1.1.1`, `versionCode 29`) và app Windows (`v1.1.1`, `versionCode 10`).

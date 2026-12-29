@@ -24,8 +24,8 @@
 👉 **[Tải bản phát hành mới nhất tại mục Releases →](https://github.com/vietdungtd91/kidtv-guard-releases/releases/latest)**
 
 Gồm 2 bản chính thức cho TV LG:
-1. **Điện thoại Android (trạm canh TV LG):** `TiviNgoan-v1.1.1.apk`
-2. **Máy tính Windows (trạm canh TV LG):** `TiviNgoan-Windows-v1.1.1.exe`
+1. **Điện thoại Android (trạm canh TV LG):** `TiviNgoan-v1.1.2.apk`
+2. **Máy tính Windows (trạm canh TV LG):** `TiviNgoan-Windows-v1.1.2.exe`
 
 *(Mỗi bản phát hành đều kèm mã **SHA-256** để bạn đối chiếu tính toàn vẹn của tệp tải về.)*
 
